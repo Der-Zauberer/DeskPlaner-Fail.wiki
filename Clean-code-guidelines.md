@@ -28,7 +28,8 @@ public static void doSomething() {
 ```java
 public static void doSomething() {
     //do this:
-    if(hasElement("something")) { //please create private method which check if "something" is an element and return
+    if(hasElement("something")) { 
+    //please create private method which check if "something" is an element and return
     }
     //not this:
     if(Object.getSomething().getAsList().contains("something")) {
